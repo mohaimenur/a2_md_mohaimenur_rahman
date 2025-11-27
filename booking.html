@@ -1,0 +1,112 @@
+<!doctype html>
+<!-- This website was created by: Md Mohaimenur Rahman -->
+<html lang="en">
+
+
+
+
+<head>
+  <title>100SMILES Dental Care – Booking</title>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="css/styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Francois+One&display=swap" rel="stylesheet">
+
+  <script src="script.js"></script> <!-- Link JavaScript to HTML -->
+</head>
+
+<body>
+  <header>
+    <div class="container"
+      style="display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family: 'Francois One', sans-serif;">
+      <div class="logo"><a href="index.html"></a><span class="logo"></span><b>100SMILES Dental Care</b></div>
+
+      <nav>
+        <a href="index.html" class="home">Home</a>
+        <a href="services.html" class="">Services</a>
+        <a href="team.html" class="">Team</a>
+        <a href="articles.html" class="">Articles</a>
+        <a href="booking.html" class="active" class="btn-book">Booking</a>
+        <a href="contact.html" class="">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <h1 class="title" style="font-family: 'Francois One', sans-serif;">Online Booking </h1>
+
+    <p class="intro" style="font-family: 'Francois One', sans-serif;color: #00000099;">
+      100SMILES Dental Care is thrilled to introduce our new online booking system!
+      Schedule appointments easily, or feel free to call us anytime.
+    </p>
+    <!-- <h1>Book an Appointment</h1> -->
+
+    <div class="booking-container" style="font-family: 'Francois One', sans-serif;color: #00000099;">
+
+      <form id="bookingForm">
+
+        <label for="name">Full Name *</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" placeholder="Enter your email">
+
+        <label for="phone">Phone Number *</label>
+        <input type="text" id="phone" placeholder="Enter phone number">
+
+        <label for="service">Select Service *</label>
+        <select id="service">
+          <option value="">-- Choose a service --</option>
+          <option value="Checkup">General Check-up</option>
+          <option value="Whitening">Teeth Whitening</option>
+          <option value="Braces">Orthodontics (Braces)</option>
+          <option value="Cleaning">Teeth Cleaning</option>
+        </select>
+
+        <label for="date">Preferred Date *</label>
+        <input type="date" id="date">
+
+        <label for="time">Preferred Time *</label>
+        <input type="time" id="time">
+
+        <label for="message">Additional Notes / Questions</label>
+        <textarea id="message" rows="4" placeholder="Write your message (optional)"></textarea>
+
+        <button type="submit" style="font-family: 'Francois One', sans-serif;">Submit Booking</button>
+      </form>
+    </div>
+
+
+    <!-- Free Trial Section -->
+    <!-- <div class="free-trial" style="font-family: 'Francois One', sans-serif;color: #00000099;">
+            <h2>Free Dental Check-up Trial</h2>
+            <p>We are excited to announce a free dental check-up trial for our valued clients!</p>
+            <p>Book now and enjoy your first visit at no cost.</p>
+        </div> -->
+
+
+  </main>
+
+  <!-- footer -->
+  <footer>
+    <div class="container" style="font-family: 'Francois One', sans-serif;color: #00000099;">
+      <div class="kv">
+        <div><strong>Contact Us</strong>
+          <p class="small" style="font-family: 'Francois One', sans-serif;color: #00000099;">• Phone: <a
+              href="tel:+61750005599">07 5000 5599</a> <br>• Fax: 07 4567 9999 <br>• Addres: 33
+            Fantail Street, Razole,
+            Queensland<br>• Email: <a href="mailto:info@100smile.com.au">admin@100smilesdentalcare.com.au</a></p>
+        </div>
+        <div><strong>Hours</strong><br>• Mon–Fri 8:30am–6:30pm <br>• Sat–Sun 8:30am–1pm</div>
+      </div>
+      <!-- <p class="small">• Phone: 07 5000 5599 <br>• Fax: 07 4567 9999 <br>• Addres: 33 Fantail Street, Razole, Queensland<br>• Email: admin@100smilesdentalcare.com.au</p> -->
+      <p class="small" style="text-align: center; color: #00000099;">&copy; Copyright 2025. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+
+</html>

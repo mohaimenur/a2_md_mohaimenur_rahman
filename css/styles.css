@@ -1,0 +1,522 @@
+/* 100SMILES Dental Care */
+
+
+:root {
+  /* --logo:#0d6efd; */
+  --ink: #222;
+  --muted: #666;
+  --bg: #fff;
+  --cta: #0a7a3e;
+  --cta-ink: #fff;
+}
+
+
+
+
+* {
+  box-sizing: border-box
+}
+
+
+html,
+body {
+  margin: 0;
+  padding: 0
+}
+
+
+/* default body */
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem;
+}
+
+
+/* header section */
+header {
+  border-bottom: 1px solid #eee;
+  background: #f8fafc;
+}
+
+
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+/* .logo .logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--logo);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 800;
+} */
+
+
+
+
+
+
+/* navbar */
+nav a {
+  text-decoration: none;
+  color: var(--ink);
+  padding: .5rem .75rem;
+  border-radius: .5rem;
+}
+
+nav a.active,
+nav a:hover {
+  background: #eaf2ff;
+  color: #0a3d8f
+}
+
+
+/* mobile nav */
+@media (max-width: 700px) {
+  header .container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+    padding-bottom: 0.8rem;
+  }
+
+  nav {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  nav a {
+    padding: 0.5rem 0.75rem;
+    background: #f0f4ff;
+    border-radius: 6px;
+    flex: 1 1 calc(50% - 0.5rem);
+    text-align: center;
+  }
+
+  /* nav a.btn-book {
+    flex: 1 1 100%; 
+    background: #0a7a3e;
+    color: #fff;
+  } */
+}
+
+
+nav a.active,
+nav a:hover {
+  background: #eaf2ff;
+  color: #0a3d8f;
+}
+
+
+
+/* Home cover and hero image */
+.hero {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  padding: 2rem 0;
+}
+
+.hero img {
+  width: 100%;
+  border-radius: 1rem;
+  display: block;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  margin: .2em 0 .4em
+}
+
+h2,
+h3 {
+  font-weight: normal;
+}
+
+h1 {
+  font-size: clamp(1.6rem, 2.5vw, 2.2rem)
+}
+
+
+/* change the font of p, li and td due to bold text */
+p,
+li,
+td {
+  font-family: Arial, sans-serif;
+  font-weight: normal;
+}
+
+
+/* button design */
+.btn {
+  display: inline-block;
+  padding: .75rem 1rem;
+  border-radius: .65rem;
+  /* font-weight: 600; */
+  text-decoration: none
+}
+
+.btn-primary {
+  background: var(--cta);
+  color: var(--cta-ink)
+}
+
+
+.btn-outline {
+  border: 2px solid var(--cta);
+  color: var(--cta);
+  background: #fff
+}
+
+/* create a space betwwen two buttons in mobile view */
+@media (max-width: 700px) {
+  p .btn {
+    margin: 0 0.4rem 0.6rem 0;
+    /* right + bottom spacing */
+  }
+}
+
+
+
+/* for mobile view of hero image */
+
+@media (max-width: 750px) {
+  .hero {
+    display: block;
+    /* stack text and image */
+    padding: 1rem;
+    /* like other containers */
+  }
+
+  .hero figure {
+    width: 100%;
+    margin: 1rem 0;
+    /* spacing around image */
+  }
+
+  .hero figure img {
+    width: 100%;
+    /* fill container */
+    max-width: 100%;
+    /* prevent overflow */
+    height: auto;
+    /* maintain aspect ratio */
+    border-radius: 1rem;
+    display: block;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+/* all grid class and card class*/
+.grid {
+  display: grid;
+  gap: 1rem
+}
+
+.grid-3 {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr))
+}
+
+.card {
+  border: 1px solid #eee;
+  border-radius: 1rem;
+  padding: 1rem;
+  background: #fff
+}
+
+.card img {
+  max-width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: .75rem
+}
+
+
+
+
+/* Booking Page */
+/* 
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  padding: 20px;
+} */
+
+.title {
+  text-align: center;
+  font-size: 2rem;
+}
+
+.intro {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 20px;
+  color: #444;
+}
+
+.booking-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+#bookingForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#bookingForm label {
+  font-weight: normal;
+}
+
+#bookingForm input,
+#bookingForm select,
+#bookingForm textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  background: #0a7a3e;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  /* font-weight: 600; */
+}
+
+/* button:hover {
+  background: #005fcc;
+} */
+
+.free-trial {
+  max-width: 600px;
+  background: #e8ffe8;
+  padding: 20px;
+  margin: 20px auto;
+  border-left: 4px solid #39b54a;
+  border-radius: 8px;
+  text-align: center;
+}
+
+
+/* Event Announcement Section */
+.event-announcement {
+  margin-top: 2rem;
+}
+
+.event-box {
+  background: #e8f6ff;
+  padding: 1.5rem;
+  border-left: 6px solid #0288d1;
+  border-radius: 0.8rem;
+  font-family: 'Francois One', sans-serif;
+}
+
+.event-box h2 {
+  margin-top: 0;
+  font-size: 1.8rem;
+  color: #222;
+}
+
+.event-box h3 {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  color: #222;
+}
+
+.event-box p {
+  line-height: 1.6;
+  color: #333;
+}
+
+.event-box ul {
+  margin-left: 1.2rem;
+  padding-left: 1rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+.event-box li {
+  margin-bottom: 0.4rem;
+}
+
+.event-warning {
+  /* font-weight: bold; */
+  margin-top: 1rem;
+  color: #d84315;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .event-box {
+    padding: 1rem;
+  }
+
+  .event-box h2 {
+    font-size: 1.4rem;
+  }
+}
+
+
+
+
+
+
+
+
+/* NewDental Technology Section*/
+.tech-section {
+  margin-top: 2rem;
+}
+
+.tech-box {
+  background: #f1f8e9;
+  padding: 1.5rem;
+  border-left: 6px solid #7cb342;
+  border-radius: 0.8rem;
+  font-family: 'Francois One', sans-serif;
+}
+
+.tech-box h2 {
+  margin-top: 0;
+  font-size: 1.8rem;
+  color: #222;
+}
+
+.tech-box p {
+  margin-bottom: 1rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.tech-box ol {
+  margin-left: 1.2rem;
+  padding-left: 1rem;
+  line-height: 1.7;
+}
+
+.tech-box li {
+  margin-bottom: 0.6rem;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .tech-box {
+    padding: 1rem;
+  }
+
+  .tech-box h2 {
+    font-size: 1.4rem;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer {
+  margin-top: 2rem;
+  border-top: 1px solid #eee;
+  color: var(--muted);
+  font-size: .95rem;
+  background: #fafafa
+}
+
+.kv {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .75rem
+}
+
+.kv div {
+  padding: .5rem .75rem;
+  background: #f6f8fa;
+  border-radius: .5rem
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse
+}
+
+.table th,
+.table td {
+  padding: .6rem;
+  border-bottom: 1px solid #eee;
+  text-align: left
+}
+
+.small {
+  font-size: .95rem;
+  color: var(--muted)
+}
+
+.notice {
+  padding: 0.75rem 1rem;
+  background: #fff2cc;
+  border: 1px solid #ffe58f;
+  border-radius: .75rem
+}
+
+
+
+ul.inline {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem
+}
+
+ul.inline li {
+  background: #f0f7ff;
+  padding: .35rem .6rem;
+  border-radius: .5rem
+}
